@@ -1,0 +1,36 @@
+INFORMAÇÕES GERAIS 
+ Nome do jogo: [A Fine Day To Die]
+ Gênero: [Ação/aventura/RPG/Estrategia/]
+ Plataformas: [PC/Mobile]
+ Público-alvo: [estudantes]
+ Versão do Documento:1.0
+ Data: [21/10/2025]
+
+sinopse:
+ [UM bruxo novato que estava apredendo magias e feitiços e viajou para uma grande ilha amaldiçoada e prescisa sobreviver e para conseguir sair]
+
+REQUISITOS FUNCIONAIS (RF)
+RF001- sistema de movimentação
+Prioridade: Alta
+
+ Movimentação: frente: W
+esquerda:a
+direita:d
+trÂs:s
+pular: espaço
+correr: ctrl
+agachar: shift
+ mirar: mouse direito
+atirar ou lançar: mouse esquerdo
+
+
+
+
+
+
+
+REQUISITOS NAO FUNSIONAIS (RNF)
+
+
+
+
