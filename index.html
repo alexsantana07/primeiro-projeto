@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Meta tags: define charset, viewport responsivo e título da página -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPG Fantasy Quest</title>
+    <style>
+        /* Reset global: remove margens e padding padrão, define box-sizing */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Estilos do body: gradiente de fundo, centraliza conteúdo na viewport */
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Container principal: limita largura e adiciona padding */
+        .container {
+            text-align: center;
+            padding: 40px;
+            max-width: 600px;
+        }
+
+        /* Título h1: tamanho grande, cor dourada com sombra */
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            color: #ffd700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+        }
+
+        /* Subtítulo: texto menor e mais claro */
+        .subtitle {
+            font-size: 1.2em;
+            color: #bbb;
+            margin-bottom: 40px;
+        }
+
+        /* Contêiner de botões: layout vertical com espaçamento */
+        .buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        /* Estilos gerais dos botões: padding, borda arredondada, transições */
+        button {
+            padding: 15px 30px;
+            font-size: 1.1em;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: bold;
+        }
+
+        /* Botão primário (Novo Jogo): gradiente dourado */
+        .btn-play {
+            background: linear-gradient(135deg, #ffd700, #ffed4e);
+            color: #000;
+        }
+
+        /* Efeito hover do botão primário: aumenta e adiciona brilho */
+        .btn-play:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.6);
+        }
+
+        /* Botões secundários: fundo semi-transparente com borda dourada */
+        .btn-secondary {
+            background: rgba(100, 100, 150, 0.6);
+            color: #fff;
+            border: 2px solid #ffd700;
+        }
+
+        /* Efeito hover dos botões secundários: fundo mais opaco e aumento */
+        .btn-secondary:hover {
+            background: rgba(150, 150, 200, 0.8);
+            transform: scale(1.05);
+        }
+
+        /* Seção de informações: texto pequeno e discreto no rodapé */
+        .info {
+            margin-top: 30px;
+            font-size: 0.9em;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+    <!-- Container principal da página -->
+    <div class="container">
+        <!-- Título do jogo com emojis -->
+        <h1>⚔️ FANTASY QUEST ⚔️</h1>
+        <!-- Subtítulo descritivo -->
+        <p class="subtitle">Embarque em uma jornada épica</p>
+
+        <!-- Seção de botões de ação -->
+        <div class="buttons">
+            <button class="btn-play">Novo Jogo</button>
+            <button class="btn-secondary">Continuar</button>
+            <button class="btn-secondary">Configurações</button>
+            <button class="btn-secondary">Créditos</button>
+        </div>
+
+        <!-- Informações de versão e copyright -->
+        <div class="info">
+            <p>Versão 1.0 • © 2024</p>
+        </div>
+    </div>
+</body>
+</html>
